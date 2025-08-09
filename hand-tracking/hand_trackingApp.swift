@@ -8,11 +8,15 @@
 import SwiftUI
 
 @main
-struct hand_trackingApp: App {
+struct HandTracking: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView()
         }
-        .windowStyle(.volumetric)
+
+        // The immersive space that defines `HeadPositionView`.
+        ImmersiveSpace(id: "HandTrackingScene") {
+            HandTrackingView()
+        }
     }
 }

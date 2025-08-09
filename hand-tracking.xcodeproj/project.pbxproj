@@ -19,7 +19,7 @@
 		CCE118082E46F48800F40EF8 /* Exceptions for "hand-tracking" folder in "hand-tracking" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				Views/Info.plist,
 			);
 			target = CCE117F92E46F48600F40EF8 /* hand-tracking */;
 		};
